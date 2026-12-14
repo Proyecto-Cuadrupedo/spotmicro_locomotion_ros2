@@ -1,5 +1,7 @@
 # SpotMicro Locomotion ROS 2
 
+> Part of **[CHASKI](https://github.com/Proyecto-Cuadrupedo)**, an open-source quadruped developed by RAS Uniandes, SinfonIA and Robocol at Universidad de los Andes. The robot model, sensors and simulation live in [`spotmicro_description`](https://github.com/Proyecto-Cuadrupedo/spotmicro_description).
+
 This repository adds a ROS 2 Jazzy locomotion layer for the simulated SpotMicro model in `spotmicro_description` using a vendored ROS 2 port of the CHAMP quadruped controller framework.
 
 The repository is intentionally separate from the robot description. `spotmicro_description` owns the URDF, Gazebo plugins, sensors, worlds, simulation launch, and ROS-Gazebo bridge for the model. `spotmicro_locomotion_ros2` owns the vendored CHAMP packages, SpotMicro CHAMP joint/link/gait configuration, the CHAMP control launch, and the bridge that converts CHAMP joint trajectories into SpotMicro Gazebo force commands.
